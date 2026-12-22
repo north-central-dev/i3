@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+/remote-access/cloudflare.json
+.env
+.env.local
+*.ovpn
+*.key
+*.pem

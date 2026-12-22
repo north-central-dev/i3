@@ -1,0 +1,2 @@
+# Reapply power settings when AC power changes.
+SUBSYSTEM=="power_supply", ACTION=="change", ENV{POWER_SUPPLY_TYPE}=="Mains", TAG+="systemd", ENV{SYSTEMD_WANTS}+="asus-eco.service"

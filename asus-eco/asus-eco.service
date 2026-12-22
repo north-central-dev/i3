@@ -1,0 +1,11 @@
+[Unit]
+Description=ASUS eco: Performance fans, low power and boost disabled
+After=asusd.service
+Wants=asusd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/asus-eco-apply.sh
+
+[Install]
+WantedBy=multi-user.target

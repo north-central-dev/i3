@@ -1,0 +1,25 @@
+general {
+    colors = true
+    interval = 5
+    output_format = "i3bar"
+    markup = "pango"
+}
+
+order += "battery 0"
+order += "tztime local"
+
+battery 0 {
+    path = "/sys/class/power_supply/BAT0/uevent"
+    last_full_capacity = true
+    format = "<span foreground='#A3BE8C'>%status %percentage (%remaining)</span>"
+    format_down = "<span foreground='#A3BE8C'>%status %percentage (%remaining)</span>"
+    status_chr = "Charging"
+    status_bat = "Battery"
+    status_full = "Full"
+    status_idle = "Idle"
+    low_threshold = 15
+}
+
+tztime local {
+    format = "<span foreground='#83CAFA'>%d-%m-%Y %H:%M</span>"
+}

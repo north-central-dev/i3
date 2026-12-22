@@ -1,0 +1,4 @@
+! Scale X11 text while keeping the original font sizes.
+Xft.dpi: 120
+Xft.hinting: true
+Xft.hintstyle: hintmedium
